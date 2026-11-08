@@ -2,6 +2,37 @@
   "feedUrl": "https://anchor.fm/s/1172d9cb4/podcast/rss",
   "episodes": [
     {
+      "guid": "9f5fea5c-1f31-4587-9135-438d574ad52a",
+      "title": "Going Viral Is About to Mean Something Completely Different | Logen | Connection Ep. 9",
+      "summary": "What if going viral wasn't about likes, shares, or algorithms, but about people caring enough to keep your content alive?",
+      "notes": [
+        "In Episode 9 of Connection, I sit down with Logen, a photographer, builder, and creator of Nostr Vault, to explore a different vision for the internet.",
+        "We talk about what it really means to own your data, why decentralization goes beyond simply holding your keys, and how Nostr is creating new possibilities for content ownership and distribution.",
+        "Logen shares his journey from photography into open-source development, how Nostr Vault is bringing personal relays and media storage directly to your devices, and how technologies like FIPS could change the way we store, share, and preserve information.",
+        "One of my favorite parts of the conversation is Logen's perspective on the cost of going viral. On today's social platforms, sharing is practically free. But what happens when sharing means committing your own storage and bandwidth to keeping something alive?",
+        "We also get into web of trust, building communities without centralized algorithms, making decentralized technology accessible to everyday people, and why the future of the internet might look a lot more human.",
+        "In this episode:",
+        "• From photography to building Nostr Vault",
+        "• Why owning your keys isn't the same as owning your data",
+        "• Personal relays, Blossom, and FIPS",
+        "• Syncing and backing up content across devices",
+        "• Rethinking virality and the real cost of sharing",
+        "• Web of trust and organic discovery",
+        "• Building a more human, decentralized internet",
+        "Explore:",
+        "Nostr Vault: https://nostrvault.app",
+        "Zap Cooking: https://zap.cooking",
+        "Connection is presented by Zap Cooking. Food. Friends. Freedom.",
+        "#Connection #Nostr #NostrVault #Decentralization #Bitcoin"
+      ],
+      "publishedAt": "2026-11-08T00:00:00Z",
+      "duration": "01:01:06",
+      "appleUrl": "https://podcasts.apple.com/us/podcast/going-viral-is-about-to-mean-something-completely-different/id6811601309?i=1000800475985",
+      "youtubeId": "W-T4YnLtEqs",
+      "youtubeTitle": "Going Viral Is About to Mean Something Completely Different | Logen | Connection Ep. 9",
+      "youtubeMatch": "exact-title"
+    },
+    {
       "guid": "70011a23-d3b8-460f-8f67-fb87929e453a",
       "title": "We Know Everything About Each Other. Except Each Other. | Connection Ep. 8",
       "summary": "We know where our friends went on vacation, what their kids are doing, and what they posted yesterday. But when was the last time we actually talked to them?",
@@ -190,5 +221,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-11-05T23:02:07Z"
+  "updatedAt": "2026-11-08T06:29:00Z"
 }
