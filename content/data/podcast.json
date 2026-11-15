@@ -2,6 +2,29 @@
   "feedUrl": "https://anchor.fm/s/1172d9cb4/podcast/rss",
   "episodes": [
     {
+      "guid": "4ffb6ca4-b22f-4ad7-9bd2-eb9723c37a6b",
+      "title": "Can You Actually Own Property on the Internet? | Arkinox | Connection Ep. 10",
+      "summary": "What if the internet wasn't just something you scrolled through, but a place you could actually explore, build in, and discover?In Episode 10 of Connection, I sit down with Arkinox, creator of Cyberspace and ONOSENDAI, to explore a radically different vision for the internet.Imagine walking through a digital world where you discover hidden places, create objects that are cryptographically tied to your identity, and enter virtual speakeasies that can only be accessed by actually traveling to their location.No central platform deciding what you can build. No company controlling the entire experience. Just an open digital world built on Nostr, cryptography, and proof of work.We explore:- How science fiction inspired the creation of Cyberspace- Why the internet should be a place to explore, not just a feed to consume- Digital ownership, identity, and creator-controlled objects- How Cyberspace V2 makes location and discovery possible online- Digital speakeasies and what it means to actually be somewhere on the internet- Building an open internet that encourages creativity instead of endless consumptionThis conversation challenges how we think about digital spaces, ownership, and what the internet could become.",
+      "notes": [
+        "Connect with Arkinox",
+        "Follow Arkinox and explore what he's building across the open internet.-",
+        "Nostr: npub1arkn0xxxll4llgy9qxkrncn3vc4l69s0dz8ef3zadykcwe7ax3dqrrh43w",
+        "- X: https://x.com/arkinoxreturns",
+        "- Onosendai: https://onosendai.tech",
+        "- Onosendai TV: https://www.youtube.com/@onosendaitv",
+        "- Speakeasy Relay: https://relay.onosendai.tech/speakeasyAbout",
+        "Connection is a podcast about people, ideas, technology, and the relationships that bring us together. Through conversations with builders, creators, and independent thinkers, we explore what it means to build a more human internet.",
+        "Subscribe for more conversations about technology, freedom, community, and the future we're creating together.",
+        "Presented by Zap Cooking — a social cooking community built on Nostr.🍳 https://zap.cookingFood. Friends. Freedom.#Connection #Nostr #Cyberspace #Arkinox #Bitcoin #ZapCooking"
+      ],
+      "publishedAt": "2026-11-15T00:00:00Z",
+      "duration": "01:09:31",
+      "appleUrl": "https://podcasts.apple.com/us/podcast/can-you-actually-own-property-on-the-internet-arkinox/id6811601309?i=1000801998518",
+      "youtubeId": "6K3eaZrmvaU",
+      "youtubeTitle": "Can You Actually Own Property on the Internet? | Arkinox | Connection Ep. 10",
+      "youtubeMatch": "exact-title"
+    },
+    {
       "guid": "9f5fea5c-1f31-4587-9135-438d574ad52a",
       "title": "Going Viral Is About to Mean Something Completely Different | Logen | Connection Ep. 9",
       "summary": "What if going viral wasn't about likes, shares, or algorithms, but about people caring enough to keep your content alive?",
@@ -221,5 +244,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-11-08T06:29:00Z"
+  "updatedAt": "2026-11-15T00:45:01Z"
 }
