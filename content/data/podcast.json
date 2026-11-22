@@ -2,6 +2,43 @@
   "feedUrl": "https://anchor.fm/s/1172d9cb4/podcast/rss",
   "episodes": [
     {
+      "guid": "dba400c0-6f79-4b07-be60-e8556737068a",
+      "title": "The Psychology of Belief, Identity & Gratitude | Brett Hansen | Connection Ep. 11",
+      "summary": "What if the beliefs you hold aren't who you are, but simply the lens through which you experience the world?",
+      "notes": [
+        "In Episode 11 of Connection, I sit down with Brett Hansen, author of The Belief Machine and Bitcoin, Not Crypto, and creator of FUGUM.",
+        "I first came across Brett through his conversations online and found a lot of alignment in his perspective on gratitude, personal responsibility, and how we choose to spend our time and energy. That inspired me to reach out and invite him onto the podcast.",
+        "Our conversation explores the psychology behind our beliefs, how they become intertwined with our identity, and why questioning them can be so uncomfortable. We also discuss how gratitude changes our experience of life, the importance of curiosity, and the power of pausing before reacting.",
+        "In this episode, we explore:",
+        "• Why we believe what we believe",
+        "• The relationship between identity, beliefs, and tribalism",
+        "• Bitcoin, conviction, and intellectual humility",
+        "• Gratitude as a daily practice",
+        "• The gap between expectations and reality",
+        "• Building healthy habits and personal protocols",
+        "• FUGUM and the art of letting go",
+        "• The challenges of building a business",
+        "• Artificial intelligence, curiosity, and critical thinking",
+        "• The importance of genuine human connection",
+        "Chapters:",
+        "00:00 – Introduction 01:05 – Getting to know Brett Hansen 04:18 – The inspiration behind The Belief Machine 07:43 – Brett's Bitcoin journey 12:27 – Developing your own conviction 16:50 – How beliefs shape our identity 20:49 – Tribalism and social belonging 22:21 – Consumerism, spirituality, and faith 26:20 – The power of gratitude 29:52 – Finding gratitude during difficult times 34:26 – Daily habits and personal protocols 38:17 – The subconscious mind and ego 42:53 – Discipline and building healthy habits 44:48 – The story behind FUGUM 47:34 – The challenges of building a business 52:51 – Reaching beyond the Bitcoin community 54:24 – Building community through connection 56:10 – Bitcoin as money 1:00:02 – AI and the future of critical thinking",
+        "Connect with Brett Hansen: X: https://x.com/Bcuz21",
+        "About Connection",
+        "Connection is a podcast about people, ideas, and the experiences that bring us together. It's about getting beyond the noise, learning from one another, and having meaningful conversations with the people behind the ideas.",
+        "Presented by Zap Cooking.",
+        "⚡ Explore Zap Cooking: https://zap.cooking",
+        "If this conversation resonated with you, consider liking, subscribing, and sharing it with someone who might find value in it.",
+        "Keep questioning. Stay curious. Keep connecting.",
+        "#ConnectionPodcast #BrettHansen #TheBeliefMachine #Gratitude #Psychology #PersonalGrowth #Bitcoin #CriticalThinking #FUGUM #ZapCooking"
+      ],
+      "publishedAt": "2026-11-22T00:00:00Z",
+      "duration": "01:07:41",
+      "appleUrl": "https://podcasts.apple.com/us/podcast/the-psychology-of-belief-identity-gratitude-brett/id6811601309?i=1000803354725",
+      "youtubeId": "m1QVfcYOtUE",
+      "youtubeTitle": "The Psychology of Belief, Identity & Gratitude | Brett Hansen | Connection Ep. 11",
+      "youtubeMatch": "exact-title"
+    },
+    {
       "guid": "4ffb6ca4-b22f-4ad7-9bd2-eb9723c37a6b",
       "title": "Can You Actually Own Property on the Internet? | Arkinox | Connection Ep. 10",
       "summary": "What if the internet wasn't just something you scrolled through, but a place you could actually explore, build in, and discover?In Episode 10 of Connection, I sit down with Arkinox, creator of Cyberspace and ONOSENDAI, to explore a radically different vision for the internet.Imagine walking through a digital world where you discover hidden places, create objects that are cryptographically tied to your identity, and enter virtual speakeasies that can only be accessed by actually traveling to their location.No central platform deciding what you can build. No company controlling the entire experience. Just an open digital world built on Nostr, cryptography, and proof of work.We explore:- How science fiction inspired the creation of Cyberspace- Why the internet should be a place to explore, not just a feed to consume- Digital ownership, identity, and creator-controlled objects- How Cyberspace V2 makes location and discovery possible online- Digital speakeasies and what it means to actually be somewhere on the internet- Building an open internet that encourages creativity instead of endless consumptionThis conversation challenges how we think about digital spaces, ownership, and what the internet could become.",
@@ -244,5 +281,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-11-15T00:45:01Z"
+  "updatedAt": "2026-11-22T06:30:16Z"
 }
