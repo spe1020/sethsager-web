@@ -2,6 +2,33 @@
   "feedUrl": "https://anchor.fm/s/1172d9cb4/podcast/rss",
   "episodes": [
     {
+      "guid": "44849267-e412-441b-a0ab-d5abdf72c53d",
+      "title": "We're More Connected Than Ever. So Why Are We So Lonely?",
+      "summary": "What does it mean to be genuinely connected in a world where we're constantly connected digitally?",
+      "notes": [
+        "In this special Thanksgiving episode of Connection, I reflect on gratitude, friendship, human nature, and the barriers we've created between ourselves.",
+        "A Thanksgiving power outage served as a simple reminder that some of life's most meaningful moments happen when the screens go dark.",
+        "I explore the difference between followers and connections, why I remain optimistic about humanity, and how Bitcoin, Nostr, and emerging technologies can help us build a different kind of future.",
+        "I also share some personal reflections on building Zap Cooking, practicing gratitude through Grateful Day, and why meaningful relationships matter more to me than traditional measures of success.",
+        "In this episode:",
+        "• Finding gratitude in unexpected moments",
+        "• Connections versus followers",
+        "• Escaping our digital cages",
+        "• Reasons to be optimistic about humanity",
+        "• Embracing uncertainty and technological change",
+        "• Bitcoin and Nostr as evolving ecosystems",
+        "• Building communities instead of audiences",
+        "• Continuous improvement and the importance of showing up",
+        "Let's build a bigger table.",
+        "Explore my projects: Zap Cooking — https://zap.cooking Grateful Day — https://gratefulday.app",
+        "Connection is a weekly conversation exploring humanity, technology, ideas, and the relationships that bring us together.",
+        "#Connection #Gratitude #Nostr #Bitcoin #HumanConnection"
+      ],
+      "publishedAt": "2026-11-29T00:00:01Z",
+      "duration": "00:35:45",
+      "appleUrl": "https://podcasts.apple.com/us/podcast/were-more-connected-than-ever-so-why-are-we-so-lonely/id6811601309?i=1000804607761"
+    },
+    {
       "guid": "dba400c0-6f79-4b07-be60-e8556737068a",
       "title": "The Psychology of Belief, Identity & Gratitude | Brett Hansen | Connection Ep. 11",
       "summary": "What if the beliefs you hold aren't who you are, but simply the lens through which you experience the world?",
@@ -281,5 +308,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-11-22T06:30:16Z"
+  "updatedAt": "2026-11-29T06:31:22Z"
 }
