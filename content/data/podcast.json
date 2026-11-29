@@ -26,7 +26,10 @@
       ],
       "publishedAt": "2026-11-29T00:00:01Z",
       "duration": "00:35:45",
-      "appleUrl": "https://podcasts.apple.com/us/podcast/were-more-connected-than-ever-so-why-are-we-so-lonely/id6811601309?i=1000804607761"
+      "appleUrl": "https://podcasts.apple.com/us/podcast/were-more-connected-than-ever-so-why-are-we-so-lonely/id6811601309?i=1000804607761",
+      "youtubeId": "mEzyJR4fiYs",
+      "youtubeTitle": "We're More Connected Than Ever. So Why Are We So Lonely?",
+      "youtubeMatch": "exact-title"
     },
     {
       "guid": "dba400c0-6f79-4b07-be60-e8556737068a",
@@ -308,5 +311,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-11-29T06:31:22Z"
+  "updatedAt": "2026-11-29T18:24:54Z"
 }
