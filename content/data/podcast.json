@@ -2,6 +2,27 @@
   "feedUrl": "https://anchor.fm/s/1172d9cb4/podcast/rss",
   "episodes": [
     {
+      "guid": "5b433bd9-ed1d-4fca-a290-8fef5255a909",
+      "title": "Building Zap Cooking: 2026 in Review & the Road to 2027",
+      "summary": "2026 was a building year.",
+      "notes": [
+        "In this solo episode of Connection, I reflect on the journey of building Zap Cooking, from a simple idea in 2023 to an open-source food community available on web, Android, and iOS.",
+        "I discuss the lessons learned through PlebLab Startup School, Nostr Valley III, building software, simplifying technology, and developing meaningful relationships along the way.",
+        "We explore why nobody joins a protocol, how Bitcoin becomes more meaningful through everyday use, and why the spirit of Kaizen — continuous improvement — is fundamental to building something sustainable.",
+        "Looking ahead to 2027, the goal is to bring the benefits of cryptographic security and Bitcoin to a broader audience through something universally human: food.",
+        "2026 was about building the foundation. In 2027, let's build a bigger table.",
+        "Learn more at https://zap.cooking",
+        "Connection — presented by Zap Cooking.",
+        "Connections, not followers."
+      ],
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "duration": "00:30:39",
+      "appleUrl": "https://podcasts.apple.com/us/podcast/building-zap-cooking-2026-in-review-the-road-to-2027/id6811601309?i=1000805934957",
+      "youtubeId": "lqXiDZ4um_0",
+      "youtubeTitle": "Building Zap Cooking: 2026 in Review & the Road to 2027",
+      "youtubeMatch": "exact-title"
+    },
+    {
       "guid": "44849267-e412-441b-a0ab-d5abdf72c53d",
       "title": "We're More Connected Than Ever. So Why Are We So Lonely?",
       "summary": "What does it mean to be genuinely connected in a world where we're constantly connected digitally?",
@@ -311,5 +332,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-11-29T18:24:54Z"
+  "updatedAt": "2026-12-06T06:31:44Z"
 }
