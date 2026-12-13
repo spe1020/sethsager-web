@@ -2,6 +2,23 @@
   "feedUrl": "https://anchor.fm/s/1172d9cb4/podcast/rss",
   "episodes": [
     {
+      "guid": "69791c66-dd0a-46c7-a06c-7be5f7486f22",
+      "title": "Rebuilding the Internet Around Human Connection | Constant Ep 14",
+      "summary": "What would the internet look like if we designed it around human relationships rather than algorithms?",
+      "notes": [
+        "In this episode of Connection, Constant joins me for a philosophical conversation about Nostr, digital identity, privacy, trust, and the evolution of online communities.",
+        "We explore why communities should come before platforms, how human relationships give cryptographic identities meaning, and why building a better internet requires more than simply recreating existing social media.",
+        "Constant also introduces TEPP, the Trust Extended Permissions Protocol, which explores how parents can create safer digital environments for their children without relying on mass surveillance.",
+        "A conversation about freedom, responsibility, education, and building a more human internet for the next generation.",
+        "Connection — presented by Zap Cooking.",
+        "https://zap.cooking",
+        "Connections, not followers."
+      ],
+      "publishedAt": "2026-12-13T00:00:00Z",
+      "duration": "01:08:02",
+      "appleUrl": "https://podcasts.apple.com/us/podcast/rebuilding-the-internet-around-human-connection/id6811601309?i=1000807193121"
+    },
+    {
       "guid": "5b433bd9-ed1d-4fca-a290-8fef5255a909",
       "title": "Building Zap Cooking: 2026 in Review & the Road to 2027",
       "summary": "2026 was a building year.",
@@ -332,5 +349,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-12-06T06:31:44Z"
+  "updatedAt": "2026-12-13T00:53:34Z"
 }
