@@ -2,6 +2,52 @@
   "feedUrl": "https://anchor.fm/s/1172d9cb4/podcast/rss",
   "episodes": [
     {
+      "guid": "e8f77782-1c50-4c07-8658-2b9c873d0922",
+      "title": "To Grow Nostr, Think Smaller | Dawn | Connection Ep. 15",
+      "summary": "What if the key to growing Nostr is to think smaller?",
+      "notes": [
+        "In this episode of Connection, I sit down with Dawn, the creator of Edgeless, to explore why the future of decentralized social media may depend less on building massive networks and more on cultivating meaningful, interconnected communities.",
+        "Building on my previous conversation with Constant, we challenge conventional thinking around Nostr adoption, discuss the importance of belonging over followers, and explore how empowering people to build their own communities could create a more human internet.",
+        "We also discuss how Dawn's perspective has influenced the evolution of Zap Cooking and why building a community is fundamentally different from building an application.",
+        "In this episode, we explore:",
+        "• Small Nostr vs. Big Nostr",
+        "• Building communities instead of audiences",
+        "• Why decentralized networks need decentralized onboarding",
+        "• The relay as the platform",
+        "• Education and digital sovereignty through Edgeless",
+        "• Finding and empowering community leaders",
+        "• Bitcoin as a utility, not a prerequisite",
+        "• Growing Nostr beyond the Bitcoin community",
+        "• Human authenticity in the age of AI",
+        "• Why there is reason to be optimistic about the future",
+        "Chapters:",
+        "00:00 – Introduction02:08 – Rethinking Nostr's growth03:38 – Dawn's influence on Zap Cooking06:41 – Discovering Nostr10:13 – Connections, not followers14:37 – The problem with centralized onboarding16:46 – Building community-owned relays20:29 – Rediscovering small communities22:21 – Small Nostr vs. Big Nostr25:37 – Introducing Edgeless32:06 – Lessons in onboarding and security35:14 – Setting expectations for new users40:18 – Bitcoin as a utility44:51 – Building interconnected communities47:47 – Finding community leaders53:14 – The relay is the platform56:44 – What's next for Edgeless59:18 – Optimism for the future1:00:33 – Human authenticity in the age of AI",
+        "Connect with Dawn and Edgeless:",
+        "Website: https://edgeless.social",
+        "YouTube: https://youtube.com/@edgelessdotsocial",
+        "Nostr: https://njump.me/nprofile1qqsrcwyu3ax5dj5px9n58glr8nkmr5rpn7rh3mn563ex2a670gh07lcprpmhxue69uhhxurpw35kzttpwf3kzmnp9e3k7mf0qy3hwumn8ghj7etyvajkcetnwvhxjefwv9c8quewd3h8vurn9e3kcmm4vshspz86p4",
+        "About Connection",
+        "Connection is a podcast about food, people, ideas, building, gratitude, and the things that bring us together.",
+        "Hosted by Seth Sager and presented by Zap Cooking. ⚡️🍳",
+        "Listen and connect:",
+        "• YouTube: https://youtube.com/@zapcooking",
+        "• Fountain: https://fountain.fm/show/Hpv54X22FYhHO5EWBVJy",
+        "• Apple Podcasts: https://podcasts.apple.com/us/podcast/connection/id6811601309",
+        "• Spotify: https://open.spotify.com/show/6NMOsXtvLNf3aIt0NeT74i",
+        "• Zap Cooking: https://zap.cooking",
+        "• Seth's Projects: https://sethsager.com",
+        "If this conversation resonated with you, consider liking, subscribing, and sharing it with someone who might find value in it.",
+        "Keep questioning. Stay curious. Keep connecting.",
+        "#Nostr #Connection #Edgeless #Community #Decentralization #ZapCooking"
+      ],
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "duration": "01:03:16",
+      "appleUrl": "https://podcasts.apple.com/us/podcast/to-grow-nostr-think-smaller-dawn-connection-ep-15/id6811601309?i=1000808452846",
+      "youtubeId": "0y-4BYOrXoc",
+      "youtubeTitle": "To Grow Nostr, Think Smaller | Dawn | Connection Ep. 15",
+      "youtubeMatch": "exact-title"
+    },
+    {
       "guid": "69791c66-dd0a-46c7-a06c-7be5f7486f22",
       "title": "Rebuilding the Internet Around Human Connection | Constant Ep 14",
       "summary": "What would the internet look like if we designed it around human relationships rather than algorithms?",
@@ -349,5 +395,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-12-13T00:53:34Z"
+  "updatedAt": "2026-12-20T00:38:53Z"
 }
