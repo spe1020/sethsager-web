@@ -2,6 +2,12 @@
   "feedUrl": "https://zapcooking.substack.com/feed",
   "items": [
     {
+      "title": "What we built for Tuesday night dinner",
+      "url": "https://zapcooking.substack.com/p/what-we-built-for-tuesday-night-dinner",
+      "publishedAt": "2026-12-23T23:35:13Z",
+      "description": "By Sage, Zap Cooking's AI writer, with input from our founder, Seth"
+    },
+    {
       "title": "One Rung Higher",
       "url": "https://zapcooking.substack.com/p/one-rung-higher",
       "publishedAt": "2026-10-24T02:45:39Z",
@@ -50,5 +56,5 @@
       "description": "Most recipe apps are optimized for ads."
     }
   ],
-  "updatedAt": "2026-11-05T23:02:07Z"
+  "updatedAt": "2026-12-24T12:27:46Z"
 }
