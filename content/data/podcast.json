@@ -58,7 +58,8 @@
       "duration": "00:55:51",
       "youtubeId": "cF4JVEp9ghM",
       "youtubeTitle": "Leave Room for Discovery | Connection Ep. 16",
-      "youtubeMatch": "exact-title"
+      "youtubeMatch": "exact-title",
+      "appleUrl": "https://podcasts.apple.com/us/podcast/leave-room-for-discovery-connection-ep-16/id6811601309?i=1000809556257"
     },
     {
       "guid": "e8f77782-1c50-4c07-8658-2b9c873d0922",
@@ -454,5 +455,5 @@
       "appleUrl": "https://podcasts.apple.com/us/podcast/why-im-rejecting-doomerism-connection-ep-1/id6811601309?i=1000789337753"
     }
   ],
-  "updatedAt": "2026-12-27T00:41:04Z"
+  "updatedAt": "2026-12-27T06:29:37Z"
 }
