@@ -2,6 +2,12 @@
   "feedUrl": "https://zapcooking.substack.com/feed",
   "items": [
     {
+      "title": "Why we don’t ask for your email when you join",
+      "url": "https://zapcooking.substack.com/p/why-we-dont-ask-for-your-email-when",
+      "publishedAt": "2026-12-27T01:36:26Z",
+      "description": "How long should a company keep your personal information after you stop using its services?"
+    },
+    {
       "title": "What we built for Tuesday night dinner",
       "url": "https://zapcooking.substack.com/p/what-we-built-for-tuesday-night-dinner",
       "publishedAt": "2026-12-23T23:35:13Z",
@@ -56,5 +62,5 @@
       "description": "Most recipe apps are optimized for ads."
     }
   ],
-  "updatedAt": "2026-12-24T12:27:46Z"
+  "updatedAt": "2026-12-28T00:42:53Z"
 }
