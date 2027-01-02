@@ -2,6 +2,12 @@
   "feedUrl": "https://zapcooking.substack.com/feed",
   "items": [
     {
+      "title": "How to plan less without drifting",
+      "url": "https://zapcooking.substack.com/p/how-to-plan-less-without-drifting",
+      "publishedAt": "2026-12-31T23:11:49Z",
+      "description": "Why a yearly theme, small habits, and unexpected stepping stones beat rigid goals."
+    },
+    {
       "title": "Why we don’t ask for your email when you join",
       "url": "https://zapcooking.substack.com/p/why-we-dont-ask-for-your-email-when",
       "publishedAt": "2026-12-27T01:36:26Z",
@@ -62,5 +68,5 @@
       "description": "Most recipe apps are optimized for ads."
     }
   ],
-  "updatedAt": "2026-12-28T00:42:53Z"
+  "updatedAt": "2027-01-02T06:29:20Z"
 }
